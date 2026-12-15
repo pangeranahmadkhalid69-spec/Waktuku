@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+body {
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  @apply bg-[#F2F4F7] text-[#14181F] antialiased dark:bg-[#0C0F14] dark:text-[#E8ECF2];
+}
+.tnum { font-variant-numeric: tabular-nums; }
